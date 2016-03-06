@@ -1,6 +1,6 @@
 Welcome to the Restaurang-Tranan wiki!
 
-Hemsida
+Av Andreas Sjöqvist, Danny Daoud och Eric Pihlgren
 
 ## PLANERING
 ### 1.1
